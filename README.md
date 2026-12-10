@@ -55,13 +55,13 @@ curl -sS https://unitxfi.com/mcp \
 
 | Category | Count | Key Tools |
 | :--- | :---: | :--- |
-| **Sensum PIT Verification & Risk Gate** | 6 | `sensum.query_truth`, `sensum.batch_risk_gate`, `sensum.verify_catalyst`, `sensum.field_propagation`, `sensum.hidden_paths`, `sensum.sec_intel` |
-| **Φ-GDI Portfolio & Tail-Risk Engine** | 4 | `gdi.solve_sbm`, `gdi.stress_test`, `gdi.evaluate_strategy`, `gdi.compute_ask` |
-| **Polymarket CLOB V2 & Prediction Radar** | 9 | `poly.scan_radar`, `poly.combo_audit`, `poly.clob_markets`, `poly.clob_book`, `poly.clob_account`, `poly.clob_order`, `poly.clob_cancel`, `poly.evaluate_bet`, `poly.paper_bet` |
-| **Hyperliquid Execution & Risk Cage** | 8 | `sense.audit_wallet`, `hl.guard_status`, `hl.configure_ratchet`, `hl.trigger_ratchet_tick`, `hl.execute_order`, `policy.mount_executor`, `policy.adjust_params`, `policy.emergency_kill` |
-| **Backtesting, Regimes & Pixel Radar** | 6 | `sim.backtest_pipeline`, `sim.step_debug_replay`, `simulate.backtest_policy`, `vec.get_asset_profile`, `vec.similar_regimes`, `sense.pixel_universe` |
-| **Autopilot Cockpit & Workspace Ops** | 9 | `sense.intel_vectors`, `cockpit.workspace_state`, `cockpit.submit_proposal`, `cockpit.configure_autopilot`, `cockpit.autopilot_positions`, `cockpit.close_position`, `cockpit.open_job`, `cockpit.inspect_event`, `cockpit.emergency_halt_all` |
-| **Genesis 1,000 & Builder Economy** | 8 | `econ.register_builder_code`, `econ.genesis_quest_board`, `econ.genesis_pass_status`, `econ.claim_genesis_pass`, `econ.revshare_ledger`, `econ.claim_revshare`, `econ.opportunity_board`, `verify.silicon_pulse` |
+| **Sensum PIT Verification & Risk Gate** | 6 | `sensum_query_truth`, `sensum_batch_risk_gate`, `sensum_verify_catalyst`, `sensum_field_propagation`, `sensum_hidden_paths`, `sensum_sec_intel` |
+| **Φ-GDI Portfolio & Tail-Risk Engine** | 4 | `gdi_optimize_portfolio`, `gdi_stress_test`, `gdi_evaluate_strategy`, `gdi_compute_ask` |
+| **Polymarket CLOB V2 & Prediction Radar** | 9 | `poly_scan_radar`, `poly_combo_audit`, `poly_clob_markets`, `poly_clob_book`, `poly_clob_account`, `poly_clob_order`, `poly_clob_cancel`, `poly_evaluate_bet`, `poly_paper_bet` |
+| **Hyperliquid Execution & Risk Cage** | 8 | `sense_audit_wallet`, `hl_guard_status`, `hl_configure_ratchet`, `hl_trigger_ratchet_tick`, `hl_execute_order`, `policy_mount_executor`, `policy_adjust_params`, `policy_emergency_kill` |
+| **Backtesting, Regimes & Pixel Radar** | 6 | `sim_backtest_pipeline`, `sim_step_debug_replay`, `simulate_backtest_policy`, `vec_get_asset_profile`, `vec_similar_regimes`, `sense_pixel_universe` |
+| **Autopilot Cockpit & Workspace Ops** | 9 | `sense_intel_vectors`, `cockpit_workspace_state`, `cockpit_submit_proposal`, `cockpit_configure_autopilot`, `cockpit_autopilot_positions`, `cockpit_close_position`, `cockpit_open_job`, `cockpit_inspect_event`, `cockpit_emergency_halt_all` |
+| **Genesis 1,000 & Builder Economy** | 8 | `econ_register_builder_code`, `econ_genesis_quest_board`, `econ_genesis_pass_status`, `econ_claim_genesis_pass`, `econ_revshare_ledger`, `econ_claim_revshare`, `econ_opportunity_board`, `verify_silicon_pulse` |
 
 ---
 
