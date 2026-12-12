@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.unitxfi/unitx-mcp",
-  "title": "UnitX Financial Execution OS MCP",
-  "description": "50 non-custodial DeFi MCP tools: Hyperliquid, Polymarket CLOB V2, Phi-GDI risk & Sensum PIT.",
-  "version": "2.4.0",
+  "title": "UnitX Non-Custodial Quant & Execution Cockpit MCP",
+  "description": "62 non-custodial MCP tools: Hyperliquid perps, Polymarket CLOB V2, 15bps backtest, Base & Phi-GDI.",
+  "version": "2.5.0",
   "websiteUrl": "https://unitxfi.com",
   "repository": {
     "url": "https://github.com/unitxfi/unitx-mcp",
