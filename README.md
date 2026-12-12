@@ -70,3 +70,8 @@ node unitx-mcp/bin/unitx-mcp-stdio.mjs
 
 ## License
 MIT
+
+## Open-Source Runner & Public Hugging Face Benchmarks
+- **Open-Source Split-Zone Python Runner (`unitx-fastbrain`)**: https://github.com/unitxfi/unitx-fastbrain
+- **20-Scenario Crypto Flash Crash & DeFi Depeg Benchmark Dataset**: https://huggingface.co/datasets/UnitX/crypto-20-flash-crash-benchmark
+- **15bps Real-Friction AI Trading Policy & Provenance Ledger**: https://huggingface.co/datasets/UnitX/llm-live-trading-arena-ledger
