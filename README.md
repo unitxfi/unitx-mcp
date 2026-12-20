@@ -1,5 +1,7 @@
 # UnitX MCP Server — Hyperliquid AI Trading Bot Shield, Polymarket CLOB V2, 15bps Crypto Backtester & Base Programmable Stocks
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-unitxfi-unitx-mcp-35695548/badge.svg)](https://www.tensorblock.co/mcp/servers/github-unitxfi-unitx-mcp-35695548)
+[![Wellknown](https://wellknown.network/agents/unitx-non-custodial-quant-execution-cockpit-mcp/badge.svg)](https://wellknown.network/agents/unitx-non-custodial-quant-execution-cockpit-mcp)
+[![Glama MCP](https://glama.ai/mcp/servers/@unitxfi/unitx-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@unitxfi/unitx-mcp)
 
 
 > **[⚡ Instant Web Cockpit (Zero Install) → `https://unitxfi.com/app/#/cockpit?ch=github-unitx-mcp`](https://unitxfi.com/app/#/cockpit?ch=github-unitx-mcp)**
